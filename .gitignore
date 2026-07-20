@@ -1,0 +1,9 @@
+【快捷上传】*/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.idea/
+.vscode/
+*.swp
+*.swo

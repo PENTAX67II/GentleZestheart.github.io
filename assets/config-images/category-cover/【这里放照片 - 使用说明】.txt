@@ -1,0 +1,24 @@
+【快捷上传】04-分区入口封面/
+--------------------------------------
+用途：放入"风光摄影 / 人像摄影 / 街头摄影" 3 个分区入口卡片的封面照片
+建议尺寸：1600x2000 像素（竖图最佳，比例 4:5）
+推荐格式：.jpg
+
+上传照片后，需要在：
+  assets/js/config.js → SITE_CONFIG.categoryEntry.entries.xxx.coverImage
+里填写：  "category-cover/你的文件名.jpg"
+
+每个分类的封面分别对应：
+  landscape.coverImage → 风光摄影分区封面
+  portrait.coverImage  → 人像摄影分区封面
+  street.coverImage    → 街头摄影分区封面
+
+例：这里放了一张 landscape-cover.jpg
+    entries: {
+      landscape: {
+        coverImage: "category-cover/landscape-cover.jpg",
+        intro: "山川湖海，日出日落，记录大自然最壮阔的瞬间",
+        displayName: "风光摄影"
+      },
+      ...
+    }

@@ -1,0 +1,19 @@
+【快捷上传】作品照片-人像/
+--------------------------------------
+用途：放入所有"人像摄影"分类的作品照片
+建议尺寸：长边 2000 像素左右
+推荐格式：.jpg
+
+上传照片后，需要在：
+  assets/js/config.js → PHOTO_DATA 数组里新增一条：
+
+{
+  id: 5,
+  sortOrder: 5,
+  name: "窗边少女",
+  category: "portrait",        // ← 这里固定写 portrait
+  src: "portrait/05.jpg",      // ← 这里填 portrait/文件名.jpg
+  desc: "自然光线的人像照",
+  detail: "这张照片拍摄于……\n当时的光线是……",
+  year: "2026"
+}

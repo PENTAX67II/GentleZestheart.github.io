@@ -1,0 +1,14 @@
+【快捷上传】02-历程区整页背景/
+--------------------------------------
+用途：放入"摄影历程与心得"整段分区的大背景照片（可选，不是必须的）
+建议尺寸：1920x1200 像素或更大
+推荐格式：.jpg
+
+上传照片后，需要在：
+  assets/js/config.js → SITE_CONFIG.journey.sectionBgImage
+里填写：  "journey-bg/你的文件名.jpg"
+
+例：这里放了一张 my-journey-bg.jpg
+    sectionBgImage: "journey-bg/my-journey-bg.jpg"
+
+如果留空不填，历程区默认使用浅白背景，依然美观。

@@ -1,0 +1,19 @@
+【快捷上传】03-历程穿插代表作/
+--------------------------------------
+用途：放入"摄影历程"每个小故事里的穿插小照片（文字会自动环绕这张图）
+建议尺寸：长边 1200 像素左右即可（横图竖图都 OK）
+推荐格式：.jpg
+
+上传照片后，需要在：
+  assets/js/config.js → SITE_CONFIG.journey.stories[i].featureImage
+里填写：  "journey-story/你的文件名.jpg"
+
+同时通过 imagePosition 字段控制图片浮动在左还是右：
+  imagePosition: "left"   图片在左，文字在右环绕
+  imagePosition: "right"  图片在右，文字在左环绕
+
+例：这里放了一张 first-camera.jpg
+    featureImage: "journey-story/first-camera.jpg"
+    imagePosition: "right"
+
+如果某个小故事不想要图片，把 featureImage 留空 "" 即可，文字自动占满。
